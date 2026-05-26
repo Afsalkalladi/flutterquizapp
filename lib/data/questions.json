@@ -1,0 +1,52 @@
+[
+  {
+    "question": "What is Flutter?",
+    "options": [
+      "Framework",
+      "Database",
+      "Browser",
+      "Operating System"
+    ],
+    "correctAnswerIndex": 0
+  },
+  {
+    "question": "Which language is used by Flutter?",
+    "options": [
+      "Java",
+      "Python",
+      "Dart",
+      "C++"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "question": "Who developed Flutter?",
+    "options": [
+      "Apple",
+      "Microsoft",
+      "Google",
+      "Meta"
+    ],
+    "correctAnswerIndex": 2
+  },
+  {
+    "question": "Which widget is used for immutable UI in Flutter?",
+    "options": [
+      "StatefulWidget",
+      "StatelessWidget",
+      "Container",
+      "Scaffold"
+    ],
+    "correctAnswerIndex": 1
+  },
+  {
+    "question": "Which command runs a Flutter app on Chrome?",
+    "options": [
+      "flutter start",
+      "flutter web",
+      "flutter chrome",
+      "flutter run -d chrome"
+    ],
+    "correctAnswerIndex": 3
+  }
+]
